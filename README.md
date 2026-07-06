@@ -1,13 +1,23 @@
-# SmartStudy Architect 🎓🧠
+# Study Guide: Mastering C++ Pointers
 
-An autonomous agent engineered to build specialized learning curricula and markdown textbooks for students.
+## 1. Core Concepts
+*   **Pointer:** A variable that stores the memory address of another variable.
+*   **Address-of Operator (&):** Used to get the memory address of a variable.
+*   **Dereference Operator (*):** Used to access the value stored at the address held by a pointer.
+*   **Initialization:** Always initialize pointers to `nullptr` if they aren't immediately assigned a valid address.
 
-## How It Works
-1. **Input:** The student requests a topic (e.g., C++ Pointers, Python Generators).
-2. **Reasoning Loop:** The agent references its system template to break the topic down logically.
-3. **Action:** The agent invokes a local file tool to save the customized study asset.
+## 2. Visual Mental Model: The Mailbox
+Imagine a row of mailboxes. 
+*   **The Address:** Each mailbox has a unique number (e.g., 101, 102). This is the **Pointer**.
+*   **The Value:** Inside the mailbox is a letter. This is the **Data**.
+*   **Dereferencing:** When you use the key (*) to open mailbox 101, you are accessing the data inside.
 
-## Course Concepts Implemented
-* **Agent Architecture:** Implemented via Gemini functional calling reasoning loops.
-* **Model Context Protocol (MCP) Pattern:** Connected via an execution tool bridge to mutate local states securely.
-* **Environment Security:** Uses `.env` configuration file decoupling to guard secret API variables.
+## 3. Practical Exercises
+
+### Exercise 1: The Classic Swap
+Write a function `void swap(int* a, int* b)` that uses pointers to exchange the values of two integers in the `main` function.
+
+### Exercise 2: Array Navigator
+Create an integer array of size 5. Use a pointer and a `for` loop to print every element of the array by incrementing the pointer (`ptr++`) rather than using array indexing (`arr[i]`).
+
+
