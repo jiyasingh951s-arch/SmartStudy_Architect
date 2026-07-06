@@ -1,7 +1,7 @@
 # SmartStudy Architect 🎓🧠
 
 ## 🚀 Overview
-SmartStudy Architect is an autonomous Computer Science Education Agent designed to help students master complex programming concepts. Built using Google Gemini 2.5 Flash, the agent leverages the model's native code execution capabilities to dynamically compile and export local high-quality markdown study assets based on student requests.
+SmartStudy Architect is an autonomous Computer Science Education Agent designed to help students master complex programming concepts. Built using Google Gemini 3 Flash, the agent leverages the model's native code execution capabilities to dynamically compile and export local high-quality markdown study assets based on student requests.
 
 ---
 
